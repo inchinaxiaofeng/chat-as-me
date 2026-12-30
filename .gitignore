@@ -1,0 +1,12 @@
+# Personal runtime & local style profiles (never commit)
+nicknames.md
+stickers.md
+refresh/*.md
+
+# Python / editor / OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.bak*
+*.err
+.DS_Store
